@@ -286,6 +286,91 @@ button.link:hover {
   font-size: 15px;
   color: var(--text);
 }
+.note-body a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.note-body a:hover {
+  text-decoration: underline;
+}
+.note-media {
+  display: block;
+  max-width: 100%;
+  max-height: 360px;
+  margin-top: 8px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+/* ---- GIF picker ---- */
+.gif-btn {
+  margin-right: auto;
+  background: transparent !important;
+  color: var(--accent) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: 9999px;
+  padding: 4px 12px !important;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.gif-btn:hover {
+  background: var(--accent-soft) !important;
+}
+.gif-picker {
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+.gif-picker-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.gif-picker-head input {
+  flex: 1;
+  border: 1px solid var(--border-strong);
+  border-radius: 9999px;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 14px;
+}
+.gif-picker-head input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.gif-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+.gif-cell {
+  padding: 0;
+  border: none;
+  background: var(--bg-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.gif-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.gif-hint {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 24px;
+}
 
 /* ---- Login screen ---- */
 .login {

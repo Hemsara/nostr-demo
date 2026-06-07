@@ -26,7 +26,7 @@ export default function Login({ onLogin }) {
 
   return (
     <div className="login">
-      <div className="login-brand">nostr</div>
+      <div className="login-brand">revert</div>
       <h1>Sign in to your account</h1>
       <p className="login-sub">See and post your own notes.</p>
 
